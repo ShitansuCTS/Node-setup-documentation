@@ -131,3 +131,72 @@ simple-node-server/
 ```
 
 ---
+
+
+
+
+
+
+
+# JavaScript Learning Roadmap
+
+This roadmap lists the **core JavaScript concepts** in a gradual order from beginner to advanced. It’s perfect for students to follow step by step.
+
+---
+
+## 🟢 Beginner Level
+1. What is JavaScript
+2. Variables
+3. Data Types
+4. Operators
+5. Conditions
+6. Loops
+7. Functions
+8. Arrays
+9. Objects
+
+---
+
+## 🟡 Intermediate Level
+10. Scope
+11. `this` keyword
+12. Arrow Functions
+13. Array Methods
+14. Destructuring
+15. Spread Operator
+16. Asynchronous JavaScript
+17. Promises
+18. `async / await`
+19. Error Handling
+
+---
+
+## 🔵 Advanced Level
+20. Execution Context
+21. Call Stack
+22. Event Loop
+23. Closures
+24. Prototypes
+25. Classes
+26. Modules
+27. Memory Management
+28. Performance Optimization
+29. Design Patterns
+
+---
+
+## 🎯 Practice & Usage
+30. DOM Manipulation
+31. API Calls
+32. Mini Projects
+
+---
+
+## ✅ Suggested Learning Flow
+> Basics → Functions → Data Structures → Async → Advanced Concepts → Practice
+
+
+
+
+
+
