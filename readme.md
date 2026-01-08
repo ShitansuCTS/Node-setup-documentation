@@ -140,8 +140,6 @@ simple-node-server/
 
 
 
-
-
 # JavaScript Learning Roadmap
 
 This roadmap lists the **core JavaScript concepts** in a gradual order from beginner to advanced. It’s perfect for students to follow step by step.
@@ -190,9 +188,8 @@ This roadmap lists the **core JavaScript concepts** in a gradual order from begi
 ---
 
 ## 🎯 Practice & Usage
-30. DOM Manipulation
-31. API Calls
-32. Mini Projects
+30. API Calls
+31. Mini Projects
 
 ---
 
