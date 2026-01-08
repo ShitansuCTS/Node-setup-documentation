@@ -130,13 +130,6 @@ simple-node-server/
 └── README.md
 ```
 
----
-
-
-
-
-
-
 
 # JavaScript Learning Roadmap
 
